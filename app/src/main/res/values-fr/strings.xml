@@ -2,8 +2,8 @@
 <resources>
     <string name="app_name">Écran de luxe</string>
     <string name="email">Courriel</string>
-    <string name="extension">sursis</string>
+    <string name="extension">Sursis</string>
     <string name="department">Département</string>
-    <string name="supervisor">superviseur</string>
+    <string name="supervisor">Superviseur</string>
     <string name="direct_reports">Rapports directs</string>
 </resources>
