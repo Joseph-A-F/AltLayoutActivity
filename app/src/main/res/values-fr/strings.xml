@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Écran de luxe</string>
+    <string name="email">Courriel</string>
+    <string name="extension">sursis</string>
+    <string name="department">Département</string>
+    <string name="supervisor">superviseur</string>
+    <string name="direct_reports">Rapports directs</string>
+</resources>
